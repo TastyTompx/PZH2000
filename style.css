@@ -1,0 +1,173 @@
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #1b1b1b;
+      color: #f0f0f0;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #000;
+      padding: 15px;
+      text-align: center;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #ccc;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff0000;
+      text-transform: uppercase;
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 100px 20px;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    #home {
+      background: linear-gradient(135deg, #2c3e50, #000);
+    }
+
+    #tech {
+      background: #222;
+    }
+
+    #gallery {
+      background: #111;
+    }
+
+    #button {
+      background-color: #333;
+    }
+
+    .btn {
+      padding: 15px 35px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      background: #00ff99;
+      color: #1d1c1e;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* PzH Bild */
+    .pzh-container {
+      position: relative;
+      display: inline-block;
+      margin-top: 30px;
+    }
+
+    .pzh {
+      width: 420px;
+      transition: transform 0.15s;
+    }
+
+    .pzh-container2 {
+      position: relative;
+      display: inline-block;
+      margin-top: 30px;
+    }
+
+    .pzhtech {
+      width: 600px;
+    }
+
+    /* Rückstoß */
+    .recoil {
+      transform: translateX(-15px);
+    }
+
+    /* Mündungsblitz */
+    .flash {
+      position: absolute;
+      right: -30px;
+      top: 1%;
+      width: 40px;
+      height: 40px;
+      background: radial-gradient(circle, yellow, orange, red);
+      border-radius: 50%;
+      opacity: 0;
+    }
+
+    .flash.active {
+      animation: flash 0.2s;
+    }
+
+    @keyframes flash {
+      0% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(2); }
+    }
+
+    /* Bildschirm-Wackeln */
+    .shake {
+      animation: shake 0.3s;
+    }
+
+    @keyframes shake {
+      0% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      50% { transform: translateX(5px); }
+      75% { transform: translateX(-5px); }
+      100% { transform: translateX(0); }
+    }
+
+    table {
+      margin: 40px auto;
+      border-collapse: collapse;
+      width: 80%;
+      max-width: 600px;
+    }
+
+    table th, table td {
+      border: 1px solid #000000;
+      padding: 12px;
+    }
+
+    table th {
+      background: #272727;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .gallery img {
+      width: 450px;
+      border-radius: 15px;
+    }
+
+    footer {
+      background: #000;
+      padding: 20px;
+      color: #ffffff;
+      text-align: center;
+    }
+
+.Überschrift {
+    text-decoration: underline;
+}
+
+#pzh {
+    border-radius: 20px;
+}
+
+#pzhtech {
+  border-radius: 20px;
+}
+

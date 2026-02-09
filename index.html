@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Die Panzerhaubitze 2000</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+</head>
+
+<body>
+
+<nav>
+  <a href="#home">Start</a>
+  <a href="#tech">Technik</a>
+  <a href="#gallery">Galerie</a>
+  <a href="#button">Der Button</a>
+</nav>
+
+<section id="home">
+  <h1>
+    <span class="Überschrift">Die Panzerhaubitze 2000:</span></h1>
+  <p>Ein Wunder der Artillerie</p>
+
+  <div class="pzh-container">
+    <img id="pzh" class="pzh"
+      src="PZH2.jpg">
+    <div id="flash" class="flash"></div>
+  </div>
+
+  <br><br>
+  <button class="btn" onclick="fire()">Feuer! 💥</button>
+</section>
+
+<section id="tech">
+  <h2>Technische Daten</h2>
+  <table>
+    <tr><th>Länge</th><td>11,69 m</td></tr>
+    <tr><th>Breite</th><td>3,50 m</td></tr>
+    <tr><th>Höhe</th><td>3,64 m</td></tr>
+    <tr><th>Kaliber</th><td>155 mm</td></tr>
+    <tr><th>Reichweite</th><td>bis 40 km</td></tr>
+    <tr><th>Feuerrate</th><td>10 Schuss / Minute</td></tr>
+    <tr><th>Besatzung</th><td>5 Personen</td></tr>
+    <tr><th>Geschwindigkeit</th><td>Straße: 60 km/h<br>Gelände: 45 km/h</td></tr>
+    <tr><th>Masse</th><td>49 t Leergewicht<br> 57.66 t (mit Dachschutz)</td></tr>
+    <tr><th>Leistung/Gewicht</th><td>13,4kW (18 PS)/t</td></tr>
+  </table>
+
+
+     <div class="pzh-containertech">
+    <img id="pzhtech" class="pzhtech"
+      src="PZH4.jpg">
+  </div>
+
+</section>
+
+<section id="gallery">
+  <h2>Galerie</h2>
+  <div class="gallery">
+    <img src="PZH1.jpg">
+    <img src="PZH3.jpg">
+    <img src="PZH5.jpg">
+    <img src="PZH6.jpg">
+  </div>
+</section>
+
+<section id="button">
+  <h2> Der Button</h2>
+  <div class="button-container">
+<button id="meinButton" onclick="zufallsText1()">Klick mich</button>
+</div>
+
+<script>
+
+const texte1 = ["🍷🗿", "Verloren", "Schlecht", "Mohnbrötchen!", "Hello World","Käse", "(●'◡'●)", "o(*^▽^*)┛"];
+
+function zufallsText1() {
+  const zufall = Math.floor(Math.random() * texte1.length);
+  document.getElementById("meinButton").innerText = texte1[zufall];
+}
+
+
+
+</script>
+<style>
+  button {
+    padding: 60px 150px;
+    font-size: 72px;
+    border-radius: 15px;
+    cursor: pointer;
+  }
+  
+</style>
+</section>
+
+<footer>
+  Test Website - nicht Perfekt<br>
+  😒😒
+</footer>
+
+<script>
+  function fire() {
+    const pzh = document.getElementById("pzh");
+    const flash = document.getElementById("flash");
+
+    // Rückstoß
+    pzh.classList.add("recoil");
+
+    // Mündungsblitz
+    flash.classList.add("active");
+
+    // Bildschirm wackelt
+    document.body.classList.add("shake");
+
+    setTimeout(() => {
+      pzh.classList.remove("recoil");
+      flash.classList.remove("active");
+      document.body.classList.remove("shake");
+    }, 300);
+  }
+</script>
+
+</body>
+</html>
